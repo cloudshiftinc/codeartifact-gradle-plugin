@@ -5,7 +5,7 @@ ktfmt = "0.64"
 okhttp = "5.5.1"
 
 [plugins]
-spotless = { id = "com.diffplug.spotless", version = "8.11.0" }
+spotless = { id = "com.diffplug.spotless", version = "8.12.0" }
 publish = { id = "com.gradle.plugin-publish", version = "2.2.1" }
 
 [libraries]
@@ -38,4 +38,4 @@ kotest-assertions-json = { module = "io.kotest:kotest-assertions-json" }
 kotest-property = { module = "io.kotest:kotest-property" }
 kotest-runner-junit5 = { module = "io.kotest:kotest-runner-junit5" }
 
-mockk = { module = "io.mockk:mockk", version = "1.14.12" }
+mockk = { module = "io.mockk:mockk", version = "1.14.13" }
